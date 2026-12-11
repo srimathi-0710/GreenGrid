@@ -1,0 +1,33 @@
+# Visual Studio / Rider / IDE
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# .NET build artifacts
+**/bin/
+**/obj/
+**/TestResults/
+*.log
+
+# Local secrets & environment files
+.env
+.env.*
+**/appsettings.Development.json
+**/appsettings.Local.json
+
+# Uploaded demo files
+backend/GreenGrid.API/wwwroot/uploads/
+
+# Angular / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+npm-debug.log*
