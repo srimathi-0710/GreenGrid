@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GreenGrid Solar — Rooftop Subsidy & Inspection Tracker
 
 Full-stack rooftop solar management platform built with **ASP.NET Core 8 (Clean Architecture)**, **Entity Framework Core & SQL Server**, **Angular 19**, and a **Gemini RAG Solar Assistant**.
@@ -65,3 +66,6 @@ cd frontend && npm test -- --watch=false
 | Engineer | `engineer1@greengrid.solar` | `Engineer@1234` |
 | Office Staff | `staff@greengrid.solar` | `Staff@1234` |
 | Admin | `admin@greengrid.solar` | `Admin@1234` |
+=======
+# GreenGrid
+>>>>>>> 014982c1dc6c380ea2f0a487cbc7ad6cfdafbaa1
